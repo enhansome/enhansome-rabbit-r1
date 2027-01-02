@@ -5,6 +5,80 @@
       "items": [
         {
           "node_type": "item",
+          "title": "r1_escape",
+          "description": "A jailbreak tool for the Rabbit r1.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 806087019,
+            "language": "Shell",
+            "license": null,
+            "last_commit": "2024-08-13T07:55:44Z",
+            "open_issues": 64,
+            "owner": "RabbitHoleEscapeR1",
+            "repo": "r1_escape",
+            "stars": 439,
+            "topics": []
+          },
+          "first_seen": "2027-01-02T02:59:28.506Z"
+        }
+      ],
+      "title": "Jailbreaks"
+    },
+    {
+      "description": null,
+      "items": [
+        {
+          "node_type": "item",
+          "title": "r1metal",
+          "description": "Replaces Rabbit OS with Linux and a single Rust program, flashed from macOS or Linux.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "r1metal: custom firmware for the Rabbit R1. Replaces Rabbit OS with Linux and one Rust program: 60 fps interface, seven themes, an AI conversation with web search on your own OpenAI key, voice notes, live translator, camera, daily news. Flash from macOS or Linux.",
+            "homepage": null,
+            "id": 1429788524,
+            "language": "Awk",
+            "license": null,
+            "last_commit": "2026-12-28T09:32:00Z",
+            "open_issues": 2,
+            "owner": "nesdeq",
+            "repo": "r1metal-rabbit-r1",
+            "stars": 26,
+            "topics": [
+              "ai-assistant",
+              "custom-firmware",
+              "custom-rom",
+              "embedded-linux",
+              "fastboot",
+              "firmware",
+              "flashing-tool",
+              "linux",
+              "linux-kernel",
+              "mediatek",
+              "mt6765",
+              "openai",
+              "r1metal",
+              "rabbit",
+              "rabbit-os",
+              "rabbit-r1",
+              "rust",
+              "translator",
+              "voice-notes"
+            ]
+          },
+          "first_seen": "2027-01-02T02:59:28.506Z"
+        }
+      ],
+      "title": "Custom Firmware"
+    },
+    {
+      "description": null,
+      "items": [
+        {
+          "node_type": "item",
           "title": "Rabbit R1 Launcher",
           "description": "An effort to adapt the Rabbit R1 Launcher for use across any Android device.",
           "children": [],
@@ -19,7 +93,7 @@
             "open_issues": 4,
             "owner": "Pinball3D",
             "repo": "Rabbit-R1",
-            "stars": 78,
+            "stars": 80,
             "topics": []
           },
           "first_seen": "2026-08-28T06:23:23.718Z"
@@ -157,7 +231,7 @@
             "open_issues": 1,
             "owner": "annabelsandford",
             "repo": "rabbit-r1-imeigen",
-            "stars": 18,
+            "stars": 19,
             "topics": []
           },
           "first_seen": "2026-08-28T06:23:23.718Z"
@@ -405,7 +479,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T17:54:16.805Z",
+    "last_updated": "2027-01-02T02:59:28.506Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of resources for hacking on the Rabbit r1",
@@ -413,17 +487,17 @@
       "id": 821623565,
       "language": null,
       "license": "MIT",
-      "last_commit": "2026-09-02T22:56:47Z",
+      "last_commit": "2026-12-23T02:59:02Z",
       "open_issues": 2,
       "owner": "sayhiben",
       "repo": "awesome-rabbit-r1",
-      "stars": 177,
+      "stars": 179,
       "topics": [
         "awesome",
         "awesome-list"
       ]
     },
-    "original_repository_sha": "e712fa3462518a95965969ca56a6f4fe59acdc67",
+    "original_repository_sha": "f5f44f55c024b20b3ec6dfb6570cd66cb5aa2eb7",
     "enhanced_repository": "enhansome/enhansome-rabbit-r1",
     "enhanced_repository_description": null,
     "title": "Awesome Rabbit R1 with stars"

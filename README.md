@@ -15,6 +15,7 @@ A list of resources (and related projects) for hacking on the Rabbit r1
 ## Contents
 
 * [Jailbreaks](#jailbreaks)
+* [Custom Firmware](#custom-firmware)
 * [Clients](#clients)
 * [Servers](#servers)
 * [Integrations & Utiliies](#integrations--utilities)
@@ -27,14 +28,18 @@ A list of resources (and related projects) for hacking on the Rabbit r1
 
 ## Jailbreaks
 
-* [r1\_escape](https://github.com/RabbitHoleEscapeR1/r1_escape) ⭐ 437 | 🐛 64 | 🌐 Shell | 📅 2024-08-13 - A jailbreak tool for the Rabbit r1.
+* [r1\_escape](https://github.com/RabbitHoleEscapeR1/r1_escape) ⭐ 439 | 🐛 64 | 🌐 Shell | 📅 2024-08-13 - A jailbreak tool for the Rabbit r1.
   * [r1 escape guide for raspberry pi](https://gist.github.com/mark-wilsons-verizon-discounts/b33bfa40a5ea281ea72f12df039e5d50)
 * [Android on Rabbit r1](https://gist.github.com/veritas06/462844437bd8c5751b85d99c78c68fd8) - Instructions for using r1\_escape to put Android on the r1.
 * [retr0id's r1 jailbreak](https://retr0.id/stuff/r1_jailbreak_next/) - Web-based / web-usb jailbreak. WIP but testable, join rabbitude discord for support.
 
+## Custom Firmware
+
+* [r1metal](https://github.com/nesdeq/r1metal-rabbit-r1) ⭐ 26 | 🐛 2 | 🌐 Awk | 📅 2026-12-28 - Replaces Rabbit OS with Linux and a single Rust program, flashed from macOS or Linux.
+
 ## Clients
 
-* [Rabbit R1 Launcher](https://github.com/Pinball3D/Rabbit-R1) ⭐ 78 | 🐛 4 | 🌐 Smali | 📅 2024-07-18 - An effort to adapt the Rabbit R1 Launcher for use across any Android device.
+* [Rabbit R1 Launcher](https://github.com/Pinball3D/Rabbit-R1) ⭐ 80 | 🐛 4 | 🌐 Smali | 📅 2024-07-18 - An effort to adapt the Rabbit R1 Launcher for use across any Android device.
 * [r1 apk patcher](https://github.com/meowstercatel/r1-apk-patcher) ⭐ 8 | 🐛 0 | 🌐 JavaScript | 📅 2024-11-28 - Tool to patch a clean rabbit apk into a working one.
 * [rabbitude launcher](https://firmburrow.rabbitu.de/rabbitude/rabbitude-launcher) - A native Android project meant run on the r1 and reimplement the r1's frontend.
 * [r1 emulator](https://firmburrow.rabbitu.de/techblooded/emulator) - AVD setup files and instructions for emulating the Rabbit R1.
@@ -49,7 +54,7 @@ A list of resources (and related projects) for hacking on the Rabbit r1
 ## Integrations & Utilities
 
 * [LAMatHome](https://github.com/dot-Justin/LAMatHome) ⭐ 67 | 🐛 7 | 🌐 Python | 📅 2025-05-25 - A self-hosted integration suite that reads notes from the Rabbithole to add functionality to the r1.
-* [Rabbit R1 IMEI Generator](https://github.com/annabelsandford/rabbit-r1-imeigen) ⭐ 18 | 🐛 1 | 🌐 HTML | 📅 2024-07-24 - a JS-based tool designed to generate and validate IMEI numbers for Rabbit R1 devices ([Live Demo](https://annabelsandford.github.io/rabbit-r1-imeigen/imei_check_v1.html)).
+* [Rabbit R1 IMEI Generator](https://github.com/annabelsandford/rabbit-r1-imeigen) ⭐ 19 | 🐛 1 | 🌐 HTML | 📅 2024-07-24 - a JS-based tool designed to generate and validate IMEI numbers for Rabbit R1 devices ([Live Demo](https://annabelsandford.github.io/rabbit-r1-imeigen/imei_check_v1.html)).
 * [Rabbitt Integration](https://github.com/GikitSRC/rabbitt_integration) ⭐ 4 | 🐛 0 | 🌐 JavaScript | 📅 2024-05-26 - Use your r1's note saving feature to control things like Discord and the Rabbitt LAM.
 * [rabbithole-api](https://github.com/meowstercatel/rabbithole-api) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2024-08-28 - An API client for rabbit r1's rabbithole.
 * [OTA Tool](https://firmburrow.rabbitu.de/emilyls/ota-tool) - A small utility for manually applying OTA updates to partition images.
@@ -102,4 +107,4 @@ A list of resources (and related projects) for hacking on the Rabbit r1
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
